@@ -16,12 +16,13 @@ Top-level hub since #1291 (it was under `Projects-___`).
 
 ## Members
 
-2 member(s), from the registry (`0_registry/projects-repos.json` in _git-repos-master).
+3 member(s), from the registry (`0_registry/projects-repos.json` in _git-repos-master).
 
 | Code | Repo | Visibility | Description |
 |---|---|---|---|
 | `4.2.1.1` | [HardTech-DeepXTech](https://github.com/diegonmarcos/HardTech-DeepXTech) | 🌐 public | HardTech-DeepXTech — deep science projects |
 | `4.3.1.1` | [HardTech-Stack-CAD-Simulators](https://github.com/diegonmarcos/HardTech-Stack-CAD-Simulators) | 🌐 public | DeepSc tools: agentic CAD (MCP) and more |
+| `4.3.1.2` | [hardtech-db-models](https://github.com/diegonmarcos/hardtech-db-models) | 🌐 public | Hardtech-CAD model library (Boats, Architecture): CAD/BIM models in Git LFS with a models.json manifest |
 
 ## Usage
 

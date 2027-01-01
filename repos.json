@@ -16,8 +16,16 @@
       "name": "HardTech-Stack-CAD-Simulators",
       "url": "git@github.com:diegonmarcos/HardTech-Stack-CAD-Simulators.git",
       "private": false,
-      "renamed_from": ["DeepSc-Tools"],
+      "renamed_from": [
+        "DeepSc-Tools"
+      ],
       "doc": "CAD and simulators (renamed from DeepSc-Tools and made public 2026-10-28, #1261): first tool is CAD with MCP servers for agentic 3D modelling (FreeCAD, Blender, AutoCAD/DXF as pinned upstream submodules under tools/cad). #1255."
+    },
+    {
+      "name": "hardtech-db-models",
+      "url": "git@github.com:diegonmarcos/hardtech-db-models.git",
+      "private": false,
+      "doc": "Model library read by the Hardtech-CAD app; registered as a data repo (#2520)."
     }
   ],
   "_root_doc": "No entries carry a group field - every member links at the root of this index, same as CG and front."
